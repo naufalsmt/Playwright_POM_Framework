@@ -44,13 +44,13 @@ jobs:
         if: always()
         run: |
           ls -la reports/
-          test -f reports/report.html && echo "Report generated successfully"
+          test -f reports/git_report.html && echo "Report generated successfully"
 
       - name: Upload HTML report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-html-report
+          name: Playwright-HTML-Report
           path: reports/git_report.html
-          if-no-files-found: ignore
+          if-no-files-found: warn
           retention-days: 14
