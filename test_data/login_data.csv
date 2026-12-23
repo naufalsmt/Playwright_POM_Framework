@@ -1,0 +1,6 @@
+Username,Password,Expected,Test_Type
+student,Password123,True,Valid_data
+student,Password1,False,Invalid_password
+student12,Password123,False,Invalid_username
+student12,Password1,False,Invalid_data
+,,False,Empty_data
